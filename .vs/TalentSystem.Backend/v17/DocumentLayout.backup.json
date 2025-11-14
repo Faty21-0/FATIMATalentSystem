@@ -1,0 +1,91 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|c:\\users\\fatima\\source\\repos\\talentsystem.backend\\talentsystem.backend\\services\\matchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|solutionrelative:talentsystem.backend\\services\\matchingservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|c:\\users\\fatima\\source\\repos\\talentsystem.backend\\talentsystem.backend\\controllers\\matchingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|solutionrelative:talentsystem.backend\\controllers\\matchingcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|c:\\users\\fatima\\source\\repos\\talentsystem.backend\\talentsystem.backend\\models\\matchingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|solutionrelative:talentsystem.backend\\models\\matchingresult.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|c:\\users\\fatima\\source\\repos\\talentsystem.backend\\talentsystem.backend\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{BCB0CD82-C5E3-4E4E-9DB4-3316DC0CCB30}|TalentSystem.Backend\\TalentSystem.Backend.csproj|solutionrelative:talentsystem.backend\\models\\skill.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MatchingResult.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Models\\MatchingResult.cs",
+              "RelativeDocumentMoniker": "TalentSystem.Backend\\Models\\MatchingResult.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Models\\MatchingResult.cs",
+              "RelativeToolTip": "TalentSystem.Backend\\Models\\MatchingResult.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:55:00.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MatchingController.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Controllers\\MatchingController.cs",
+              "RelativeDocumentMoniker": "TalentSystem.Backend\\Controllers\\MatchingController.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Controllers\\MatchingController.cs",
+              "RelativeToolTip": "TalentSystem.Backend\\Controllers\\MatchingController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:14:08.235Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "MatchingService.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Services\\MatchingService.cs",
+              "RelativeDocumentMoniker": "TalentSystem.Backend\\Services\\MatchingService.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Services\\MatchingService.cs",
+              "RelativeToolTip": "TalentSystem.Backend\\Services\\MatchingService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAA0AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:13:19.967Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "skill.cs",
+              "DocumentMoniker": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Models\\skill.cs",
+              "RelativeDocumentMoniker": "TalentSystem.Backend\\Models\\skill.cs",
+              "ToolTip": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\Models\\skill.cs",
+              "RelativeToolTip": "TalentSystem.Backend\\Models\\skill.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-14T07:12:25.321Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

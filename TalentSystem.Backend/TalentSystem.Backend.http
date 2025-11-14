@@ -1,0 +1,6 @@
+@TalentSystem.Backend_HostAddress = http://localhost:5116
+
+GET {{TalentSystem.Backend_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

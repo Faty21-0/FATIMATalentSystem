@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "Aq7vd4a8mpY=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Fatima\\source\\repos\\TalentSystem.Backend\\TalentSystem.Backend\\TalentSystem.Backend.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Fatima\\.nuget\\packages\\microsoft.aspnetcore.openapi\\9.0.9\\microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "C:\\Users\\Fatima\\.nuget\\packages\\microsoft.openapi\\1.6.17\\microsoft.openapi.1.6.17.nupkg.sha512"
+  ],
+  "logs": []
+}
